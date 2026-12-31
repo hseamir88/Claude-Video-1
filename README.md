@@ -8,9 +8,9 @@ Video kesedaran media sosial (9:16, 2:57) tentang kewajipan melantik **Penyelara
 
 # Video: How to Play Beyblade X Like a Pro
 
-English tutorial, 9:16, 1:56, with narration, captions, music and sound effects.
+English tutorial, 9:16, 1:52, with narration, captions, music and sound effects.
 
 - 🎬 Video: [`output/How_To_Play_Beyblade_Like_A_Pro.mp4`](output/How_To_Play_Beyblade_Like_A_Pro.mp4)
 - 📝 Script: [`beyblade/src/script.json`](beyblade/src/script.json) (`say` = spoken, `cap` = on screen; timing follows the narration)
-- 🎙 Own voice: put `00.wav`, `01.wav`, ... (one per script line) in `beyblade/voice/`, then rebuild
+- 🎙 Narration: `beyblade/voice/00.wav`, `01.wav`, ... (one per script line, made by `beyblade/src/narrate.py`); replace them with your own recordings, then rebuild
 - 🛠 Rebuild: `beyblade/build.sh`
